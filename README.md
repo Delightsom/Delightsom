@@ -22,19 +22,23 @@ Pinned repositories demonstrate real-world security automation and program orche
 ## Core Strengths
 
 **GRC Program Leadership & Risk Orchestration**  
-Enterprise security governance, cross-functional delivery, stakeholder alignment, metrics-driven execution  
+Enterprise governance design, cross-functional delivery, executive reporting, metrics-driven security programs  
 
-**AI-Enabled Security & GRC Automation**  
-Human-in-the-loop automation, risk scoring, policy mapping, AI-assisted evidence workflows, and responsible AI use in security programs  
+**Compliance-as-Code & Control Engineering**  
+Automated control mapping, evidence generation, continuous compliance for NIST 800-53, FedRAMP, ISO, SOC 2  
 
-**Compliance Automation & Control Engineering**  
-NIST 800-53, FedRAMP, ISO 27001, SOC 2, evidence automation, audit readiness, policy-as-code  
+**Vulnerability & POA&M Automation**  
+Risk-based prioritization, SLA governance, remediation workflows, and continuous risk reduction  
 
-**Vulnerability & Remediation Governance**  
-Risk prioritization, SLA tracking, remediation workflows, and continuous monitoring  
+**Third-Party & Supply Chain Risk Management**  
+Vendor security assessments, SBOM automation, dependency risk monitoring, due diligence workflows  
 
-**Automation & Cloud Security Tooling**  
-Python, GitHub Actions, Terraform scanning, YAML/JSON policy frameworks, security pipelines  
+**Privacy Engineering & Regulatory Automation**  
+DPIA workflows, privacy-by-design scoring, data risk tracking, audit-ready privacy operations  
+
+**AI-Enabled Security Automation**  
+Human-in-the-loop governance, intelligent risk scoring, automated playbooks, scalable security operations  
+
 
 ---
 
