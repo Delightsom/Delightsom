@@ -46,3 +46,4 @@ Human-in-the-loop governance, intelligent risk scoring, automated playbooks, sca
 
 LinkedIn: [https://www.linkedin.com/in/ibinabo-bob-manuel/]  
 Email: [ibinabo.bobmanuel@gmail.com]
+Portfolio: [https://ibinabo.org](https://ibinabo.org)  
