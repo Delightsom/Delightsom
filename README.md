@@ -1,4 +1,4 @@
-# Hi, I'm Ibinabo BobManuel (BB)
+# Hi, I'm Ibinabo BobManuel
 
 ### Security GRC & Privacy Leader · Risk & Compliance Programs · AI Governance
 
